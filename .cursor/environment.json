@@ -1,0 +1,17 @@
+{
+  "name": "MakComb Lab",
+  "install": "cargo build --release",
+  "terminals": [
+    {
+      "name": "makcomb server",
+      "command": "PORT=5000 cargo run --release",
+      "description": "MakComb Lab HTTP server (crypto oracle) listening on http://localhost:5000"
+    }
+  ],
+  "ports": [
+    {
+      "name": "web",
+      "port": 5000
+    }
+  ]
+}
